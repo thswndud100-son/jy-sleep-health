@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caffeine Half-Life &amp; Sleep Cutoff Calculator — Hour-by-Hour Curve | The Sleep Almanac</title>
+<meta name="description" content="Pick espresso, coffee, matcha, tea, energy drinks or cola, set your times and bedtime, and see the hour-by-hour caffeine curve, remaining mg at bedtime and your sleep cutoff time.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1B263B">
+<link rel="canonical" href="https://sleep.jyplaygame.com/caffeine-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Sleep Almanac">
+<meta property="og:title" content="Caffeine Half-Life &amp; Sleep Cutoff Calculator — Hour-by-Hour Curve | The Sleep Almanac">
+<meta property="og:description" content="Pick espresso, coffee, matcha, tea, energy drinks or cola, set your times and bedtime, and see the hour-by-hour caffeine curve, remaining mg at bedtime and your sleep cutoff time.">
+<meta property="og:url" content="https://sleep.jyplaygame.com/caffeine-calculator.html">
+<meta property="og:image" content="https://sleep.jyplaygame.com/assets/img/og-cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231B263B'/%3E%3Cpath d='M41 13a20 20 0 1 0 11 34A23 23 0 0 1 41 13z' fill='%23FAF8F5'/%3E%3Ccircle cx='47' cy='20' r='2.4' fill='%23D97742'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Caffeine Half-Life & Sleep Cutoff Calculator",
+  "url": "https://sleep.jyplaygame.com/caffeine-calculator.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any (web browser)",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Pick drinks, times and bedtime to see an hour-by-hour caffeine curve, remaining milligrams at bedtime and your sleep cutoff time."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is the remaining caffeine at bedtime calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For each drink we apply the half-life model: remaining = dose × 0.5^(hours before bed ÷ half-life). The default half-life is 5 hours, the average for healthy adults; you can switch to 3 or 7 hours. It assumes fast absorption, so it is an estimate rather than a blood test."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What half-life should I choose?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Average (5 h) suits most people. Choose Fast (3 h) if you clear caffeine quickly or drink it early, and Slow (7 h) if you are sensitive, pregnant, taking hormonal contraceptives or some medicines, or simply notice coffee keeps you awake. Reported values range from about 1.5 to 9.5 hours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the cutoff target 25 mg at bedtime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no official threshold for sleep disruption; it varies by person. We use 25 mg as a practical marker — about a quarter of a standard cup of brewed coffee — because small residues are unlikely to disturb most sleepers. You can compare with the 8-hour rule above."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this calculator include caffeine from chocolate or tea?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It includes brewed coffee, instant coffee, espresso, decaf, matcha, green and black tea, cola, energy drinks and energy shots. Chocolate and some supplements also contain caffeine; add an energy shot or a custom smaller drink if you want to approximate them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my data sent anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The whole calculation runs in your browser with JavaScript. Nothing you type is transmitted, stored or logged."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://sleep.jyplaygame.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Caffeine Calculator",
+      "item": "https://sleep.jyplaygame.com/caffeine-calculator.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="The Sleep Almanac home">
+      <span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M41 9a24 24 0 1 0 14 40A27 27 0 0 1 41 9z"/></svg></span>
+      <span>The Sleep Almanac<small>by JYPLAYGAME</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Home</a> <a href="./index.html#sleep-calculator">Bedtime</a> <a href="./caffeine-calculator.html" aria-current="page">Caffeine</a> <a href="./sleep-debt-checker.html">Sleep Debt</a> <a href="./index.html#guides">Guides</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="container">
+    <span class="kicker">Interactive tool &middot; free &amp; private</span>
+    <h1>Caffeine Half-Life &amp; Sleep Cutoff Calculator</h1>
+    <p class="lede">Pick your drinks and when you had them, set your bedtime, and watch the hour-by-hour milligram curve. See how much caffeine is still active when your head hits the pillow &mdash; and the time you should have finished it.</p>
+    <div class="pill-row">
+      <span class="pill">Last reviewed: December 2026</span>
+      <span class="pill">Half-life model &middot; 1.5&ndash;9.5 h range</span>
+      <span class="pill">FDA 400 mg daily guide</span>
+      <span class="pill">Runs on your device</span>
+    </div>
+  </div>
+</section>
+
+<div class="container" id="caffeineCalc">
+  <div class="tool-layout">
+    <aside class="panel panel-sticky" aria-label="Caffeine inputs">
+      <h2>Build your caffeine day</h2>
+      <div class="field">
+        <span class="field-label">1 &middot; Add a drink</span>
+        <div class="drink-picker" id="drinkPicker"></div>
+        <p class="field-hint">Amounts follow Mayo Clinic&rsquo;s caffeine chart. Matcha is a typical 8 fl oz cup from 1 tsp; brands vary.</p>
+      </div>
+      <div class="field">
+        <span class="field-label">2 &middot; Your drinks today</span>
+        <div class="drink-list" id="drinkList"></div>
+        <p class="field-hint">Set the time you drank each one and the number of servings.</p>
+      </div>
+      <hr class="panel-divider">
+      <div class="mini-grid">
+        <div class="mini-field">
+          <label for="bedTime">Bedtime</label>
+          <input class="time-input" type="time" id="bedTime" value="23:00">
+        </div>
+        <div class="mini-field" style="display:flex;align-items:flex-end">
+          <p class="field-hint" style="margin:0">A bedtime before noon is treated as the coming night (e.g. 1 AM).</p>
+        </div>
+      </div>
+      <div class="field" style="margin-top:16px;margin-bottom:8px">
+        <span class="field-label">Your caffeine half-life</span>
+        <div class="seg seg-sm" id="halfLifeSeg" role="group" aria-label="Caffeine half-life">
+          <button type="button" data-hl="3" aria-pressed="false">Fast &middot; 3 h</button>
+          <button type="button" data-hl="5" aria-pressed="true">Average &middot; 5 h</button>
+          <button type="button" data-hl="7" aria-pressed="false">Slow &middot; 7 h</button>
+        </div>
+        <p class="field-hint">Healthy adults average about 5 hours; individual values range roughly 1.5&ndash;9.5 hours (genetics, pregnancy, medications).</p>
+      </div>
+      <div class="privacy-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Everything stays in your browser &mdash; no data is sent or stored.</span></div>
+    </aside>
+
+    <section class="panel result-panel" id="cafResult" aria-live="polite" aria-label="Caffeine results">
+      <div class="result-head safe"><div class="result-top"><div class="result-ico" aria-hidden="true">&#9790;</div><div><h2 class="result-title">Calculating your curve&hellip;</h2><p class="result-sub">Loading the caffeine model.</p></div></div></div>
+    </section>
+  </div>
+
+  <section class="section-tight">
+    <div class="narrow">
+      <div class="section-head"><span class="kicker">How the model works</span><h2>The science behind the curve</h2><p>Caffeine is absorbed quickly and cleared mostly by the liver enzyme CYP1A2. Its plasma concentration falls roughly exponentially, which is why we talk about a half-life: the time it takes to halve.</p></div>
+      <div class="trust-grid">
+        <div class="trust-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>Half-life: about 5 hours</h3><p>Sleep Foundation reports a range of roughly 1.5&ndash;9.5 hours; a comprehensive review puts it at 3&ndash;7 hours in adults, longer in pregnancy.</p></div></div>
+        <div class="trust-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 3 5 6 5 9a5 5 0 0 1-10 0c0-3 2-6 5-9z"/></svg></span><div><h3>400 mg a day</h3><p>The FDA cites 400 mg/day as not generally associated with negative effects for most healthy adults &mdash; about two to three 12-oz coffees.</p></div></div>
+        <div class="trust-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-4 3 2 4-6"/></svg></span><div><h3>Sleep cutoff</h3><p>In a controlled trial, 400 mg taken 6 hours before bed still cut total sleep by 1.1&ndash;1.2 hours. Specialists suggest an 8-hour cutoff.</p></div></div>
+      </div>
+      <div class="table-wrap" style="margin-top:24px">
+        <table aria-label="Typical caffeine content by drink">
+          <thead><tr><th>Drink</th><th>Serving</th><th>Caffeine</th><th>Source</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Brewed coffee</strong></td><td>8 fl oz (237 ml)</td><td>96 mg</td><td>Mayo Clinic</td></tr>
+            <tr><td><strong>Espresso</strong></td><td>1 fl oz (30 ml)</td><td>63 mg</td><td>Mayo Clinic</td></tr>
+            <tr><td><strong>Instant coffee</strong></td><td>8 fl oz (237 ml)</td><td>62 mg</td><td>Mayo Clinic</td></tr>
+            <tr><td><strong>Brewed decaf</strong></td><td>8 fl oz (237 ml)</td><td>1&ndash;15 mg (varies)</td><td>Mayo Clinic / Healthline</td></tr>
+            <tr><td><strong>Black tea</strong></td><td>8 fl oz (237 ml)</td><td>48 mg</td><td>Mayo Clinic</td></tr>
+            <tr><td><strong>Green tea</strong></td><td>8 fl oz (237 ml)</td><td>29 mg</td><td>Mayo Clinic</td></tr>
+            <tr><td><strong>Matcha tea</strong></td><td>8 fl oz, 1 tsp powder</td><td>~70 mg (typical)</td><td>Estimate</td></tr>
+            <tr><td><strong>Cola</strong></td><td>8 fl oz (237 ml)</td><td>33 mg</td><td>Mayo Clinic</td></tr>
+            <tr><td><strong>Energy drink</strong></td><td>8 fl oz (237 ml)</td><td>79 mg</td><td>Mayo Clinic</td></tr>
+            <tr><td><strong>Energy shot</strong></td><td>2 fl oz (60 ml)</td><td>200 mg</td><td>Mayo Clinic</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="disclaimer"><strong>Disclaimer:</strong> This calculator is a simplified half-life model for general education. Absorption, individual metabolism, medications, pregnancy and portion size all change real blood levels. It is not medical advice.</div>
+    </div>
+  </section>
+</div>
+
+<section class="section-tight" aria-labelledby="faq-h">
+  <div class="narrow">
+    <div class="section-head"><span class="kicker">FAQ</span><h2 id="faq-h">Caffeine calculator questions</h2></div>
+    <div class="faq-list"><div class="faq-item"><h3>How is the remaining caffeine at bedtime calculated?</h3><p>For each drink we apply the half-life model: remaining = dose × 0.5^(hours before bed ÷ half-life). The default half-life is 5 hours, the average for healthy adults; you can switch to 3 or 7 hours. It assumes fast absorption, so it is an estimate rather than a blood test.</p></div><div class="faq-item"><h3>What half-life should I choose?</h3><p>Average (5 h) suits most people. Choose Fast (3 h) if you clear caffeine quickly or drink it early, and Slow (7 h) if you are sensitive, pregnant, taking hormonal contraceptives or some medicines, or simply notice coffee keeps you awake. Reported values range from about 1.5 to 9.5 hours.</p></div><div class="faq-item"><h3>Why is the cutoff target 25 mg at bedtime?</h3><p>There is no official threshold for sleep disruption; it varies by person. We use 25 mg as a practical marker &mdash; about a quarter of a standard cup of brewed coffee &mdash; because small residues are unlikely to disturb most sleepers. You can compare with the 8-hour rule above.</p></div><div class="faq-item"><h3>Does this calculator include caffeine from chocolate or tea?</h3><p>It includes brewed coffee, instant coffee, espresso, decaf, matcha, green and black tea, cola, energy drinks and energy shots. Chocolate and some supplements also contain caffeine; add an energy shot or a custom smaller drink if you want to approximate them.</p></div><div class="faq-item"><h3>Is my data sent anywhere?</h3><p>No. The whole calculation runs in your browser with JavaScript. Nothing you type is transmitted, stored or logged.</p></div></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html" aria-label="The Sleep Almanac home">
+        <span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M41 9a24 24 0 1 0 14 40A27 27 0 0 1 41 9z"/></svg></span>
+        <span>The Sleep Almanac<small>by JYPLAYGAME</small></span>
+      </a>
+      <p>A calm, plain-English guide to sleep science: free sleep-cycle, caffeine and sleep-debt calculators plus evidence-checked guides. Operated by JYPLAYGAME.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <a href="./index.html#sleep-calculator">Sleep Cycle Calculator</a>
+      <a href="./caffeine-calculator.html">Caffeine Calculator</a>
+      <a href="./sleep-debt-checker.html">Sleep Debt Checker</a>
+    </div>
+    <div class="footer-col">
+      <h4>Guides</h4>
+      <a href="./why-you-wake-up-at-3am.html">Waking at 3 a.m.</a>
+      <a href="./caffeine-cutoff-time-for-sleep.html">Caffeine Cutoff Time</a>
+      <a href="./how-much-deep-sleep-do-you-need.html">Deep &amp; REM Sleep</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span data-year>2026</span> The Sleep Almanac &middot; Operated by JYPLAYGAME</span>
+    <span>Last reviewed: December 2026 &middot; General information only &middot; Not medical advice</span>
+  </div>
+</footer>
+<script src="./assets/js/site.js"></script>
+<script src="./assets/js/caffeine.js"></script>
+</body>
+</html>
