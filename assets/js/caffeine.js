@@ -282,7 +282,7 @@
     if (c.rows.length && c.rows.some(function (r) { return r.late; })) {
       acts.push('Drinking after your cutoff? Half-caff, decaf (2–15 mg a cup) or a smaller serving keeps the ritual without the load. Decaf is not zero — an 8 fl oz cup can hold 2–15 mg.');
     }
-    acts.push('Half-life varies widely (about 1.5–9.5 hours). Pregnancy, some medications, oral contraceptives and slower CYP1A2 metabolism push it longer — try the <strong>Slow · 7 h</strong> setting if you are sensitive.');
+    acts.push('Half-life varies widely (about 1.5–9.5 hours). Some medications, oral contraceptives and slower CYP1A2 metabolism push it longer — try the <strong>Slow · 7 h</strong> setting if you are sensitive. This calculator is not suited to pregnancy, when caffeine can take far longer to clear; follow your clinician\u2019s advice.');
     body += '<div class="section-block"><h3>What to do tonight</h3><ul class="action-list">';
     for (var a = 0; a < acts.length; a++) body += '<li>' + acts[a] + '</li>';
     body += '</ul></div>';
