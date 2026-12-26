@@ -151,7 +151,7 @@
     body += '</div>';
 
     if (weOver > 0 && debt > 0) {
-      body += '<p class="field-hint" style="margin-top:10px">Your weekend lie-in adds about ' + fh(weOver * 2) + ' above your goal. That bonus is not subtracted from your debt, because recovery sleep is not one-for-one: in a 2016 lab study, 1 hour of sleep debt took about 4 days of longer sleep to repay, and a 2019 NIH-funded study found a weekend sleep-in did not reverse metabolic effects of the short week.</p>';
+      body += '<p class="field-hint" style="margin-top:10px">Your weekend lie-in adds about ' + fh(weOver * 2) + ' above your goal. That bonus is not subtracted from your debt, because recovery sleep is not one-for-one: in a small 2016 lab study of 15 young men, 1 hour of sleep debt took about 4 days of longer sleep to repay, and a 2019 NIH-funded study found a weekend sleep-in did not reverse metabolic effects of the short week.</p>';
     }
     if (weOver > 0 && debt === 0) {
       body += '<p class="field-hint" style="margin-top:10px">Your weekend sleep adds about ' + fh(weOver * 2) + ' above your goal — a small surplus is fine. Sleeping more than 1–2 hours later than your weekday wake time can nudge your body clock, so keep weekends close.</p>';
